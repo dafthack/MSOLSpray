@@ -18,7 +18,7 @@ Invoke-MSOLSpray -Enum -UserList .\userlist.txt -Password ILoveBatman
 This tool adds users to the valid_users.txt file that meet any one of the following criteria: 
   - Valid Credentials
   - Invalid Password but Valid Username
-  - Password match but MFA in use
+  - Valid Credentials but MFA in use
   - Locked Accounts
   - Account with Expired Passwords
 
