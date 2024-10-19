@@ -15,7 +15,7 @@ This tool adds users to the valid_users.txt file that meet any one of the follow
   - Locked Accounts
   - Account with Expired Passwords
 
-Modifications to script are marked with '#Enum' - PAN1K
+Modifications to original script are marked with '#Enum' - PAN1K
 
 ## Why another spraying tool?
 Yes, I realize there are other password spraying tools for O365/Azure. The main difference with this one is that this tool not only is looking for valid passwords, but also the extremely verbose information Azure AD error codes give you. These error codes provide information relating to if MFA is enabled on the account, if a tenant doesn't exist, if a user doesn't exist, if the account is locked, if the account is disabled, if the password is expired and much more.
@@ -36,7 +36,7 @@ Invoke-MSOLSpray -Enum -UserList .\userlist.txt -Password Winter2020
 ```
 UserList  - UserList file filled with usernames one-per-line in the format "user@domain.com"
 Password  - A single password that will be used to perform the password spray.
-Enum      - Optional flag to output valid users, including locked accounts, to a file.
+Enum      - Optional flag to enumerate and output valid usernames to a file.
 OutFile   - A file to output valid results to.
 Force     - Forces the spray to continue and not stop when multiple account lockouts are detected.
 URL       - The URL to spray against. Potentially useful if pointing at an API Gateway URL generated with something like FireProx to randomize the IP address you are authenticating from.
