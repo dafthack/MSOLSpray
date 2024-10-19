@@ -8,6 +8,13 @@ This modification allows MSOLSpray to conveniently be used for identifying valid
 
 Simply use the '-Enum' option and once the tool completes its execution, the tool will print "Valid users saved to valid_users.txt" and the file 'valid_users.txt' will appear in the same location where you ran this tool.
 
+You will need a userlist file with target email addresses one per line within a PowerShell terminal and a single password used for the password spray.
+
+```PowerShell
+Import-Module MSOLSpray.ps1
+Invoke-MSOLSpray -Enum -UserList .\userlist.txt -Password ILoveBatman
+```
+
 This tool adds users to the valid_users.txt file that meet any one of the following criteria: 
   - Valid Credentials
   - Invalid Password but Valid Username
@@ -29,7 +36,7 @@ You will need a userlist file with target email addresses one per line. Open a P
 
 ```PowerShell
 Import-Module MSOLSpray.ps1
-Invoke-MSOLSpray -Enum -UserList .\userlist.txt -Password Winter2020
+Invoke-MSOLSpray -UserList .\userlist.txt -Password Winter2020
 ```
 
 ### Invoke-MSOLSpray Options
