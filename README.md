@@ -3,7 +3,7 @@ A password spraying tool for Microsoft Online accounts (Azure/O365). The script 
 
 BE VERY CAREFUL NOT TO LOCKOUT ACCOUNTS!
 
-## Why another fork?
+## Why another fork?.. Enumerate and output valid usernames to a file!
 This modification allows MSOLSpray to conveniently be used for identifying valid usernames collected during the reconnassaince phase.
 
 Simply use the '-Enum' option and once the tool completes its execution, the tool will print "Valid users saved to valid_users.txt" and the file 'valid_users.txt' will appear in the same location where you ran this tool.
