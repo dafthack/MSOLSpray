@@ -6,7 +6,7 @@ BE VERY CAREFUL NOT TO LOCKOUT ACCOUNTS!
 ## Why another fork?.. Enumerate and output valid usernames to a file!
 This modification allows MSOLSpray to conveniently be used for identifying valid usernames collected during the reconnassaince phase.
 
-Simply use the '-Enum' option and once the tool completes its execution, the tool will print "Valid users saved to valid_users.txt" and the file 'valid_users.txt' will appear in the same location where you ran this tool.
+Simply use the '-Enum' option and once the tool completes its execution, the tool will print "Valid usernames saved to Valid-Usernames.txt" and the file 'Valid-Usernames.txt' will appear in the same location where you ran this tool.
 
 You will need a userlist file with target email addresses one per line within a PowerShell terminal and a single password used for the password spray.
 
@@ -15,7 +15,7 @@ Import-Module MSOLSpray.ps1
 Invoke-MSOLSpray -Enum -UserList .\userlist.txt -Password ILoveBatman
 ```
 
-This tool adds users to the valid_users.txt file that meet any one of the following criteria: 
+This tool adds users to the Valid-Usernames.txt file that meet any one of the following criteria: 
   - Valid Credentials
   - Invalid Password but Valid Username
   - Valid Credentials but MFA in use
