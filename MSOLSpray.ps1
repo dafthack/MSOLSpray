@@ -11,9 +11,9 @@ function Invoke-MSOLSpray{
 			
 		This modification allows MSOLSpray to conveniently be used for identifying valid usernames collected during the reconnassaince phase.
 
-		Simply use the '-Enum' option and once the tool completes its execution, the tool will print "Valid users saved to valid_users.txt" and the file 'valid_users.txt' will appear in the same location where you ran this tool.
+		Simply use the '-Enum' option and once the tool completes its execution, the tool will print "Valid usernames saved to Valid-Usernames.txt" and the file 'Valid-Usernames.txt' will appear in the same location where you ran this tool.
 
-		This tool adds users to the valid_users.txt file that meet any one of the following criteria: 
+		This tool adds users to the Valid-Usernames.txt file that meet any one of the following criteria: 
 			- Valid Credentials
 			- Invalid Password but Valid Username
 			- Valid Credentials but MFA in use
@@ -202,13 +202,13 @@ function Invoke-MSOLSpray{
     for ($i = 0; $i -lt $validUsers.Count; $i++) {
         if ($i -eq ($validUsers.Count - 1)) {
             #Enum - Write the last user without a newline
-            Add-Content -Path "valid_users.txt" -Value $validUsers[$i] -NoNewline
+            Add-Content -Path "Valid-Usernames.txt" -Value $validUsers[$i] -NoNewline
         } else {
             #Enum - Write other users with a newline
-            Add-Content -Path "valid_users.txt" -Value "$($validUsers[$i])"
+            Add-Content -Path "Valid-Usernames.txt" -Value "$($validUsers[$i])"
         }
     }
 
-    Write-Host "Valid users saved to valid_users.txt"  #Enum - Output message
+    Write-Host "Valid usernames saved to Valid-Usernames.txt"  #Enum - Output message
 	}
 }
